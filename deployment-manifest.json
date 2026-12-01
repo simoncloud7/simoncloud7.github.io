@@ -1,0 +1,1224 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "revision": "c585588773a48913c48e905b5f384353ce3a65c6a122d2efe48f1c4c98763dad",
+  "frontend_version": "103cb6e96b50",
+  "entry": "index.html",
+  "pages": [
+    "planet.html",
+    "universe.html",
+    "heroes.html"
+  ],
+  "includes_videos": false,
+  "model_count": 73,
+  "static_only": true,
+  "subdirectory_supported": true,
+  "raw_library_included": false,
+  "frontend_source_hashes": {
+    "appearance-tracker.mjs": "5ab2284e8c944aaa5567a5231aed765b5b4586f15f095e0a601a300aa8342c40",
+    "camera-surface-guard.js": "256f6facca9aa6ccb3d56bff499a23d2a1e046396258579d5d3956beae4d5cd5",
+    "cape-motion.mjs": "92dee1d4013255ee42febe9e10679694e2fc4c24f12a05c3bc61d482801c5f7d",
+    "clock-experiments.mjs": "d89e66f5b91e855857022d4466978b48cf637baed6f991eb2e1d85001b375fb3",
+    "clock-hero-runtime.js": "9941c02a9805edd2842d7e4dac6ec1d088680ecc7bddbc13ad1e0fe864646f6a",
+    "clock-lab.css": "33a02fb7fd2edc2f971c3cb155c2f0dfadbe3ee4a9ba371f15e8590a21917ef5",
+    "clock-lab.js": "0908bb29c328c596d39c155ed2a5f72a08617e1d0c46b234f596bd8ea3cc13f4",
+    "clock-marker.js": "ea64c4e779ba532170ed72281918ddc5f82e0f719893a8589e39e2b71818a739",
+    "clock-motion.mjs": "098db5097f0aea1e7181a52fffc66195ae37b1cbf0ddbb4ca4d6e2ba163bd5d3",
+    "cloud-drift-runtime.js": "eb513482153edccb1f3176b6cee7941b98b9b19c37849c52030e0699816eb19d",
+    "cloud-drift.mjs": "40b76ac618f038b6d28cc12e0620c4b5801ab3e992f6b2266814586810660298",
+    "comparison-view.js": "92980b6db5162229eeb8b967cf3edbbd7406e22eaa57f8abf14044e1e531275d",
+    "daylight-runtime.js": "62c05450efb7d6dbcdfd8d996fdb6ad31d518296d54b1dcd0d809e4bfdf86a9a",
+    "daylight.mjs": "6891e05aac57cddfa5f0152a61d88b1772d42f8c40c16861be9379031989b432",
+    "device-viewport.mjs": "34640fb8a18b210d05cf842c7157cd72c2829f7dc211e95784b9f0791127e5ce",
+    "experiment-captions.js": "3f61f2a92090a952a63712316b63ece20a6ae0ec221de7e3988976d0e6e4df0d",
+    "experiment-label.js": "51eaef1ed3a55e6b69534b818845c32043519e6cf7446475c08700a74e3dee96",
+    "experiment-session.mjs": "cc20c434812eb90382612ebe28b1e40a5400398c00b46308bfe79177c46bb0da",
+    "experiment-stage.js": "c8387cb5ff4df2012ca93226a825323f5a25f4adcebe1c2eb4191961ac2d49f8",
+    "exterior-camera.mjs": "54fd5b5c8e6c140ae70e7a024d8eca6a61020d3f94dfb4d346c5032a95d8ce60",
+    "fable-runtime.js": "f7c07c75e46e7d979680a28c3ff0f380e52be1beb52ce56fa43d071c2ca0eae4",
+    "fable.mjs": "56cf33bcf347170fbe550eaa1ec5abb53f80710e183eb8f1da0ee70ddcc1d0ed",
+    "flight-camera.js": "183a628e422c7d03b8ce55f317a85fb2bc3ee600d3536552a5529b8f45cad575",
+    "flight-clearance.js": "d0fca2553931dc7ba2b2398e336e8861a2e60fda520d232f6f9158fb31ce667d",
+    "flight-runtime.js": "a90a9cba3e043344b0b9244a6ccefa2b4780469a8a4f5473e946d7b7fd58708f",
+    "flight.mjs": "3ea9c2012420a77e62d3fefd3bfa14ad97b7ab9b54bb602ada6dcf1e80364493",
+    "floating-panels.mjs": "19f24b332fdbc472f755374bca747e2878e35f1b25e3d15a96f0b1c3d4dbc69e",
+    "frame-orbit-controls.js": "29657fea58ed42c6cda91ba6cee7f4fd4bdfb54a51683e4b98bedc032099d350",
+    "geodesic-projection.mjs": "3816822a5504c810a629e023002cdf01d5d72b48e11bff24246ca2f4ab7fb520",
+    "geodesic-runtime.js": "8cd77cab3dcff35e8e829145c8be9f330fe8d0ca2398fb5f9e240b7195bac134",
+    "gravity.mjs": "76a5fdcf6a4069ab7ee98d93c13d88f1018d2c576a52455cb2b6e1068a3811e3",
+    "harbor-camera.js": "78c372b49c882a99785ea782c877a89a4d5be5a0b3f62f12b75f5b0ded013726",
+    "hero-designs.json": "aa6bcdb6aa58510917277425ef5cb88b000f259a6ea7174302c5dc278af6e382",
+    "hero-motion-spec.json": "961b0d2ccde0a84c816734faed511f2a209f32159a158c4b92e668d69a1ce9dd",
+    "hero-motions.mjs": "15e89e297d47ccb4def86e3d19d8363c0a57de7f40868d16072fde244c2b2d74",
+    "hero-ring-landing.js": "8c1d944b021de53090b357fa584f285bc831d179e593c2d99c064c1b0e9f5776",
+    "hero-style.js": "d1dd6e91337e8c1ae56af29031a2ff8e19e68a56accc716da50b5591c40fe424",
+    "heroes.css": "69be331761e1c369bcb4b022e6733155461b6dd4999c98d85f361822d888bbcd",
+    "heroes.html": "67d1e5690e02ad1734c3d73cee57d31d75e7453d6e43873d19c46a71e59ae84d",
+    "heroes.js": "2a04172772c4e77336be59ace58b4c7d20107cf1d09fd8e14fd00f49304c1686",
+    "interstellar.mjs": "a016ac33a1596b11e53ab0b407aeafdb933205105c05e28fe82edb30ba7e2373",
+    "lake-orbit.mjs": "52b20d5f867b927e8adf992933364d82d1e7d03b307eaaef76530f9457fa164f",
+    "lake-runtime.js": "c918c5465beaa75737e05b70cec6cd71308007d8f139f51352ec1adcbf1b5517",
+    "light-space-runtime.js": "a6bc03a1266c4df5a23aa38bb6e140e46584eefd8c8eccc20322a9194d18169c",
+    "light-space.mjs": "18c449445a1cca7434feee12b2e27f3d7c052fc8dc2567d1aca1d89a1f6320f9",
+    "mage-visit-runtime.js": "2f33562c9bac9cd71d2e6f94b7c650a77047425f924ce4aae1f89de7be4e4e7c",
+    "marine-routes.json": "1f46d7c11996a8968c02df7b29cdcbede69613b099cc9592f5900dd0ff3446a6",
+    "marine-runtime.js": "11444e02677330e51f493d639917d823f0b3732d03a2cf326e417eaa5c09d401",
+    "marine-safety.js": "8bcf5bd2bfacd9cfa5d56ed0729cc455444f92b9e6c5ed8662daff3de6dbecda",
+    "marine.mjs": "9d417cd37a3f1b545a9797c2e3adf506d1af01cb7ba944849dc0a68e4226e424",
+    "model-cache.mjs": "4b9144b905211e951da47e1cd46aea73f54f1870632821796fc5c748920de9ee",
+    "mountain-weather-runtime.js": "f320f8fb49524e9bdbedfee4e1a57b3e89dcc13054a5d11cc34fb76f2527ba92",
+    "mountain-weather.mjs": "351e016c821c0d2eae8cc2c1fbc507d47b132c4e743d69870c61d8c2edf7a728",
+    "ocean-current.mjs": "6b13b1392a03672d179903ca1f990038b5b57f421b1667548de33888996307f2",
+    "ocean-flow.json": "28d7d738969cc925935ddb247e554a507861fea7fd7242aa68871a9f6f5bd87c",
+    "performance-tracking.mjs": "9d7b14484646bcee5c9879d20df029d0e09fe9071544b589ca53826e694032c8",
+    "photo-caption.mjs": "9107b960476f877c3fa007f8f73cc2575031e0a0b76f96cbf5e9869233cb8c28",
+    "photo-store.mjs": "b46d5ef704dd820018c2b17538ce9a0b58ca4e0851eeca3d5c35a7deeffa47bc",
+    "planet-layout.css": "f46e1060ae5331b8f233f25e35f98c412b3483889efcc29221d55f0adfd40a41",
+    "planet-layout.json": "e366b798cd6f90c7ba3738d334730c523b9d24aa98a1510680e5045ad5666063",
+    "planet-readable.css": "48085b1332cab7b6bfabaa30b5eb98fc03a2a90cf90ca1fc041191eba4cb7deb",
+    "planet.css": "a3dbc6faf307381059c87dff97442df234adaed5b873a5d40136a023279c5f27",
+    "planet.html": "d7c57c9fa941c2898eb32e0d859b662801a57dfb450078151b19d8e43ff84263",
+    "planet.js": "fc080506f25c103eb89ce4b670ae5c3a882f93f1759081565005fb0152257146",
+    "portal-mage.js": "88f04fc930906021cd409205947815a8f8b8407fdaf51c0a03e3044e208ac9c6",
+    "portal-transit.mjs": "a3265ff186fb52ad3c8a7de6f38bd1abb83650c7588bd437531ba4a6a7959a51",
+    "ray-caption-layout.mjs": "2239a6295581ec396eead3d1301cf92f019ac641fde071f3a12a632fc919edbf",
+    "relativity.mjs": "39ddbefd7e9bdcbf88a30dc9286b0d2c399955c9f9a4c2ae8ce94db2753b4eb8",
+    "render-performance.mjs": "952f3bdae8abd29102e6b3b41baa9a954095f94efbb3ca10be35d0052814f3da",
+    "rescue-memory.css": "4537c4e3658db1882a3433da47acb24b0e13c3e2476103df128e5d97e7bc00cf",
+    "rescue-memory.js": "da581a8b0144c3e49d3f9ce3de0a572584fe124236e9e74bba39f111be65a5be",
+    "rescue-memory.mjs": "b9497124914695542b1f583b59c0796b8558d957e55e42dc143a9824b0593db0",
+    "runner-afterimages.js": "a5d3a99bd4336387b147d1a8599a26357922387039045c1af8e46a617a7e3a56",
+    "runner-reunion-story.mjs": "860030d70f80d0956e98337b1885a0b0fdf0009b9254556397d2f0fee7be1918",
+    "runner-reunion.js": "d900372bad788b776f5f7a18a8685fe639943df3578b1185e93f16654b685092",
+    "satellite-hero-rescue.js": "74172559debdc4e9d29781c21873d1774cf1323129b9b4054d1c7cbc42c43011",
+    "satellite-ops-runtime.js": "47f1fb74c74fbaa6d413876135ce4439117ae7974109f1c41bd86e383d69b680",
+    "satellite-ops.mjs": "54a2abe725bbed25cb12e45b0cc01a020c97bd992017d209c5444b25bff2dd87",
+    "satellite-orbit-story.mjs": "af66232a0c181ad80179682ba9dc6b2194dcdfafbb578ccd993f76c2c3fa39ba",
+    "satellite-propulsion.js": "d356a98f62ef286094549a51f81200be47aa3bcfc984ee4a4538d2757d92bbf3",
+    "satellite-weather-runtime.js": "23e4238a7adcefdf5f193dc450d33c3dd624e1e11d328c0242b1f5c8a576314f",
+    "satellite-weather.mjs": "6826ede8a5f25cb5a53a2f67eecaddf5e61873e313b70deb76a9d396a8aef41e",
+    "scene-interface.js": "acf54a144473c2b720c015522fb818907c31859c428d1c193fc21e92838b9fde",
+    "scene-loading.css": "42914717c57b13eb464a73c7af8d0759232a433436326518c0753b8d032ccb8b",
+    "scene-loading.js": "b84069a754be6d0ba8389e27ea6af275ef13735f61d49bc5a9132f0eeff1cdfc",
+    "scene-navigation.css": "b6b8c0594b8a4af03c7d7a0cc572577a162b747fcf55638262e1b2cf834b1667",
+    "scene-panels.css": "8a16a0eee88f86d1784180ca499728b7fd905160a9c0389dd633d20745378596",
+    "scene-panels.js": "8d7eed81e4c4be8e465e56ac424533f746ac3a34e91005a12155baed60558c54",
+    "scene-viewport.js": "14a7280421aaf0fa1c3f8e2b88f9b32d9068fd9e51b2519beb4d9e15d9f9da16",
+    "scenic-camera.mjs": "c8b60d171698c1286c57c1afbc8e652c30c8dba76fae5db54bec10033928c0d9",
+    "science-guides.js": "cc287e127707b19a7c4f3bb8f5cff6ad2500063d58cdecb192897db5ac8b3333",
+    "sensor-visibility.mjs": "d7ed6aafd6b8a90f0f06b1ed22131119a2d72271267bb4d34d1e44c92d43606e",
+    "settings-reset.mjs": "ca83afff0649d47657e3699e4852bc6677b682fa3681ecbc88c0e37696e489cb",
+    "shadow-pass.mjs": "98893b757fd4fcf95aa7d411a9656a43578853d46f19138ae4e97650322f6035",
+    "spacewalk-runtime.js": "d3e951dcc6e1b6bdf9b8a04e5378af904bb696c06a7968241b99bdd9192572c5",
+    "spacewalk.mjs": "15eb76d637eee2dcf15605dd503578ca91fee1af518824e0bdd3287a539e2d96",
+    "spatial-slice-frame.js": "8f7af2eb39b5353656b62a708fa3081ac6494a227498a09fa296453845b41fa7",
+    "spider-city-leap.js": "e80d5b248eabec916ccfccec697e634b33c11db66715a0fa00ceddf81accadd0",
+    "spider-ground.js": "09ebb24b7e8a4669c8e40823655c531ac08006ee5f0e16826513a6c10600950c",
+    "spider-repair.js": "4a435a3c07763874d0e908835949cde6aea9a7c78f2b737db41518cf31f2f456",
+    "spider-rescue.css": "a304e452711441cf89cc30cee86bd00779072c17eda0747fd75e6ca3e73bf71d",
+    "spider-rescue.js": "c8f66dd7d7f92b3bd75a1de25de60d0c6237b398b393338e50eae8730afe52cf",
+    "spider-rescue.mjs": "a9c07ee9b97ef9e1fc441283b577f6bb710cf7332a23752f78e7c9228cec60a0",
+    "spider-rig.js": "76b325fa0ea8ff9e507be8074b4122cf1780e98f5671302bfe931e63e7c72a67",
+    "spider-standby.js": "9a78795d9c32cfef08fb8f837601f57f8a6a7142fa72ec10cf44c7facbb104c8",
+    "starter-signal.js": "21ac5fa9b5106e320960def1da02397a1e3cfbd057b0b5b3542bddd0cc1f84e9",
+    "surface-observer-runtime.js": "c141785cbed4494a08e7554f23d0303656b89e9acc740bf53321691774406e92",
+    "surface-observer.mjs": "8a1f56bd61ab8452c2c67cb57d34eae92e5dceafaa18c749ba24bf4f73898b56",
+    "tidal-light.mjs": "00768501e9abb5d13aeb66c439400771917b4de69b6b43828d9c62a5f358f950",
+    "tidal-phase-controls.js": "8a971ae0f8c2cc12c8a40ca17ee150b35fc3f15f25c706f2406ed79ce4b53c76",
+    "twin-runtime.js": "6009659d3ed92024958358c4e0782290e7dbe714edfb1b33566e707d6d4a24cf",
+    "twin-story.mjs": "3e8e4d47361e007a920679727ce8fff64552b4dd90cdd1f78c00528e338c95b8",
+    "universe-assets.js": "9750cac1e4d16498b6b33cd2708c3a6d3046420368f104bb73450f7ffedfe8bf",
+    "universe-assets.json": "2acb35eadcab3daf439404f949210270179139c11c00f252c46a00416bee1d4e",
+    "universe.css": "0eac27e9009f1968e058e1b6e8d7fb6b85cccb93079dece42f938e9f729502c9",
+    "universe.html": "cf3d4ece5f96fe3aa56175a1c8d4acc092758926acb701ce03d8194031a3be68",
+    "universe.js": "eb0f45437fe5ba6e7ea9fb134497a8107be4633ce6c12ec34b0331763fa3500f",
+    "vendor/addons/controls/OrbitControls.js": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e",
+    "vendor/addons/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "vendor/addons/utils/BufferGeometryUtils.js": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6",
+    "vendor/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "viewer.js": "70a017c9e597a42dc2005898159445826c41a5382bcff17dce3b84a7e943e9a9",
+    "visitor-board.js": "27fd5ab71c12881078e9824eef3709b9afb225f87449fb6c696d0d4e5be01573",
+    "visitor-stats.mjs": "8117f0aacb69f943736a9c0c2265f97f219b7d9e377821b19afac4973ded5b18",
+    "weaver-flight.js": "80cf7d3954e2759fef70926bc449447dae7ccb7187d0d233a5246808932d7bec",
+    "weaver-rig.js": "3a63f2d97fa17108b38ca7fba79de2216d184087e4ea555684400d1250472d8e",
+    "whirlpool-runtime.js": "c8f774bc56cdb773b884f46aa7df029d25f421948293fd4bff51f2399f58268c",
+    "whirlpool.mjs": "f35342908b5077bc0714cc4b4423ef77b497672af6a6956120d2ea220e0394ce"
+  },
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DEPLOY-README.txt",
+      "bytes": 3467,
+      "sha256": "51cf18ff504cddfccfb4aabc60a6238e124e97d6f0ee6a67c9e6147dcaf571b1"
+    },
+    {
+      "path": "appearance-tracker.mjs",
+      "bytes": 914,
+      "sha256": "5ab2284e8c944aaa5567a5231aed765b5b4586f15f095e0a601a300aa8342c40"
+    },
+    {
+      "path": "assets/roc-flag.svg",
+      "bytes": 868,
+      "sha256": "80c2ef41c14d8424677015f48a6e49f3c0fa32c615a7c28db534335f78d14755"
+    },
+    {
+      "path": "attributions.txt",
+      "bytes": 9573,
+      "sha256": "10cc7925912ccdbe4a21e52d04b2b04f2f09acb3e884b14cc6034145696a5c33"
+    },
+    {
+      "path": "camera-surface-guard.js",
+      "bytes": 1862,
+      "sha256": "ebbed063b27e75500a6dda23306654242e1e5f8704432e91dd48446e6e6b6317"
+    },
+    {
+      "path": "cape-motion.mjs",
+      "bytes": 4700,
+      "sha256": "92dee1d4013255ee42febe9e10679694e2fc4c24f12a05c3bc61d482801c5f7d"
+    },
+    {
+      "path": "clock-experiments.mjs",
+      "bytes": 582,
+      "sha256": "621b85e8d4385e06433f73b158f3e8ff6381dd4ac6af94904751a1cc1cfd741c"
+    },
+    {
+      "path": "clock-hero-runtime.js",
+      "bytes": 21618,
+      "sha256": "2fc5ffdeb82e9711c27c75c57ee9219261bd26d889b6a5fad668a1f04876ffbc"
+    },
+    {
+      "path": "clock-lab.css",
+      "bytes": 9074,
+      "sha256": "33a02fb7fd2edc2f971c3cb155c2f0dfadbe3ee4a9ba371f15e8590a21917ef5"
+    },
+    {
+      "path": "clock-lab.js",
+      "bytes": 8295,
+      "sha256": "4ef037a2cb7581a9a293c9aaa8cdabb679d96f60b8aeb38034f70b383770429a"
+    },
+    {
+      "path": "clock-marker.js",
+      "bytes": 3904,
+      "sha256": "ea64c4e779ba532170ed72281918ddc5f82e0f719893a8589e39e2b71818a739"
+    },
+    {
+      "path": "clock-motion.mjs",
+      "bytes": 718,
+      "sha256": "f1d617f41a873c5023f85edc9a02486a2ccd6460fde2976ace29ab09ad3cb0ea"
+    },
+    {
+      "path": "cloud-drift-runtime.js",
+      "bytes": 4163,
+      "sha256": "fa746c056663a9fad551e1c4484ea24f8a09125f29d8a761fe5bb7fefc0258a8"
+    },
+    {
+      "path": "cloud-drift.mjs",
+      "bytes": 2143,
+      "sha256": "40b76ac618f038b6d28cc12e0620c4b5801ab3e992f6b2266814586810660298"
+    },
+    {
+      "path": "comparison-view.js",
+      "bytes": 1251,
+      "sha256": "92980b6db5162229eeb8b967cf3edbbd7406e22eaa57f8abf14044e1e531275d"
+    },
+    {
+      "path": "credits.html",
+      "bytes": 20474,
+      "sha256": "fd637c0127d5880b9bcfab4bca3f2471715a23f883cd354b11ed0ada15897b68"
+    },
+    {
+      "path": "daylight-runtime.js",
+      "bytes": 13513,
+      "sha256": "f6e2aa77f463bce1e4d11c15687f956b136d36d49d664eff65a7fcd1717a7b6b"
+    },
+    {
+      "path": "daylight.mjs",
+      "bytes": 3778,
+      "sha256": "6891e05aac57cddfa5f0152a61d88b1772d42f8c40c16861be9379031989b432"
+    },
+    {
+      "path": "device-viewport.mjs",
+      "bytes": 6178,
+      "sha256": "34640fb8a18b210d05cf842c7157cd72c2829f7dc211e95784b9f0791127e5ce"
+    },
+    {
+      "path": "experiment-captions.js",
+      "bytes": 8137,
+      "sha256": "3f61f2a92090a952a63712316b63ece20a6ae0ec221de7e3988976d0e6e4df0d"
+    },
+    {
+      "path": "experiment-label.js",
+      "bytes": 1397,
+      "sha256": "51eaef1ed3a55e6b69534b818845c32043519e6cf7446475c08700a74e3dee96"
+    },
+    {
+      "path": "experiment-session.mjs",
+      "bytes": 578,
+      "sha256": "cc20c434812eb90382612ebe28b1e40a5400398c00b46308bfe79177c46bb0da"
+    },
+    {
+      "path": "experiment-stage.js",
+      "bytes": 8890,
+      "sha256": "22cdedff65cfe6f29b5678e870dc146480208c1fb2e9e2ebb119b0d1d4b06554"
+    },
+    {
+      "path": "exports/capy-heroes/3e776ac33053/manifest.json",
+      "bytes": 33667,
+      "sha256": "192e831b085f621e6abfe73c6f460d2d4eda4b8b3dc53f5a96d373d519e5ebc5"
+    },
+    {
+      "path": "exports/interstellar-kit/30458f409f00/manifest.json",
+      "bytes": 15112,
+      "sha256": "ec658bc2a7590fcd57dd0c2ae1d1f1b00500d2794cbbfb211cee0cf19d6fae78"
+    },
+    {
+      "path": "exports/relativity-planet/5c2eb1d03e47/manifest.json",
+      "bytes": 162379,
+      "sha256": "a8814acd72e01f79df18b78d0b0196aeec0d0cc4593b96c989d68b372ecf4aa0"
+    },
+    {
+      "path": "exterior-camera.mjs",
+      "bytes": 1010,
+      "sha256": "54fd5b5c8e6c140ae70e7a024d8eca6a61020d3f94dfb4d346c5032a95d8ce60"
+    },
+    {
+      "path": "fable-runtime.js",
+      "bytes": 16465,
+      "sha256": "caed2733727770c1d84770f4a07ca5dddec263367a5c8e58ca9355974ddb2530"
+    },
+    {
+      "path": "fable.mjs",
+      "bytes": 2160,
+      "sha256": "33334d59fa78ffd7a8b9a0c8a97e18fae705c3749255e456b2c889507eb9f5b9"
+    },
+    {
+      "path": "flight-camera.js",
+      "bytes": 3961,
+      "sha256": "f935afeb9ba5a4d278b491f35b2ef0ea34555dd62c843b420336d4018fed8e09"
+    },
+    {
+      "path": "flight-clearance.js",
+      "bytes": 2964,
+      "sha256": "7c7eaf73ed8201f7a0eef4c94eba4548ffa2cc0f1a9398373e88f95942c259e5"
+    },
+    {
+      "path": "flight-runtime.js",
+      "bytes": 25732,
+      "sha256": "c57d6e17941f8dad043b2fb333288a62973097e6fd66c2f80a03c97f6f2c599e"
+    },
+    {
+      "path": "flight.mjs",
+      "bytes": 2238,
+      "sha256": "3ea9c2012420a77e62d3fefd3bfa14ad97b7ab9b54bb602ada6dcf1e80364493"
+    },
+    {
+      "path": "floating-panels.mjs",
+      "bytes": 8021,
+      "sha256": "30f2525f5be268c77706df358c50a5282d8592a3750fe13cda1d97f86233265e"
+    },
+    {
+      "path": "frame-orbit-controls.js",
+      "bytes": 1795,
+      "sha256": "29657fea58ed42c6cda91ba6cee7f4fd4bdfb54a51683e4b98bedc032099d350"
+    },
+    {
+      "path": "geodesic-projection.mjs",
+      "bytes": 266,
+      "sha256": "e8fea12d5b09c907f548b9d7dcf6c288bb567481daf1137a61228e4160422c96"
+    },
+    {
+      "path": "geodesic-runtime.js",
+      "bytes": 7598,
+      "sha256": "6d6b6cfeebf2e980f850b1045ece4dd5ac1c98f82cdbbd93a6b6271039cb0881"
+    },
+    {
+      "path": "gravity.mjs",
+      "bytes": 2482,
+      "sha256": "6e7a7c96007274d8b5017f0c92641263c0a7e50b95931ad7bf4fb18bb83107fc"
+    },
+    {
+      "path": "harbor-camera.js",
+      "bytes": 1612,
+      "sha256": "78c372b49c882a99785ea782c877a89a4d5be5a0b3f62f12b75f5b0ded013726"
+    },
+    {
+      "path": "hero-designs.json",
+      "bytes": 2343,
+      "sha256": "03576fb060036251de70a6fb456ecc598c6a485f25fbf17397565f57c7e132e4"
+    },
+    {
+      "path": "hero-motion-spec.json",
+      "bytes": 1241,
+      "sha256": "961b0d2ccde0a84c816734faed511f2a209f32159a158c4b92e668d69a1ce9dd"
+    },
+    {
+      "path": "hero-motions.mjs",
+      "bytes": 647,
+      "sha256": "15e89e297d47ccb4def86e3d19d8363c0a57de7f40868d16072fde244c2b2d74"
+    },
+    {
+      "path": "hero-ring-landing.js",
+      "bytes": 11401,
+      "sha256": "007daa079d8fc2b6e4894a430114c54b63d7ae53767a2a6d6a7f7b492f59d6c5"
+    },
+    {
+      "path": "hero-style.js",
+      "bytes": 1251,
+      "sha256": "d1dd6e91337e8c1ae56af29031a2ff8e19e68a56accc716da50b5591c40fe424"
+    },
+    {
+      "path": "heroes.css",
+      "bytes": 4684,
+      "sha256": "69be331761e1c369bcb4b022e6733155461b6dd4999c98d85f361822d888bbcd"
+    },
+    {
+      "path": "heroes.html",
+      "bytes": 5075,
+      "sha256": "abef2e7bfa6ffbab66ec81fa181d9cb832453c5541c94df746f1c5bec4c62613"
+    },
+    {
+      "path": "heroes.js",
+      "bytes": 14448,
+      "sha256": "3f756464ea6212e5d5a848988b657314c7441064077ba6e4a91ec745a86a8f04"
+    },
+    {
+      "path": "index.html",
+      "bytes": 51204,
+      "sha256": "9cb1b16729747b52605b52c8a9014da5e5f947dc73eb2fe00af8170f20b1421f"
+    },
+    {
+      "path": "interstellar.mjs",
+      "bytes": 2660,
+      "sha256": "a016ac33a1596b11e53ab0b407aeafdb933205105c05e28fe82edb30ba7e2373"
+    },
+    {
+      "path": "lake-orbit.mjs",
+      "bytes": 367,
+      "sha256": "52b20d5f867b927e8adf992933364d82d1e7d03b307eaaef76530f9457fa164f"
+    },
+    {
+      "path": "lake-runtime.js",
+      "bytes": 5472,
+      "sha256": "6a91333507ab24577cbb02eccab4df4b20887126edbec7bba1154b10e4983e6b"
+    },
+    {
+      "path": "licenses/1c05c68c34f9-1c05c68c34f9708415aa-OFL-NotoSansTC.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "licenses/36000fc766ad-36000fc766ad50e2b1da-capy-spider.md",
+      "bytes": 6263,
+      "sha256": "36000fc766ad50e2b1da71b6e97a9040ea998e5b00f05b084acfcccf56f61505"
+    },
+    {
+      "path": "licenses/60849e0632d6-60849e0632d6d6a57dae-HERO-MOTION-KIT.md",
+      "bytes": 1533,
+      "sha256": "60849e0632d6d6a57dae39830503f30e9acf28855129426f10a704324a5a6e10"
+    },
+    {
+      "path": "licenses/96d8154f29d7-96d8154f29d7f6bd20fe-README.md",
+      "bytes": 2017,
+      "sha256": "96d8154f29d7f6bd20febf1741d69bd46e1a48d672593d15e125dd97f23dd780"
+    },
+    {
+      "path": "light-space-runtime.js",
+      "bytes": 27484,
+      "sha256": "886582ac09df22531ab8d18bc0dd7edbbbcb364021c1c0441e4664f757d3e85c"
+    },
+    {
+      "path": "light-space.mjs",
+      "bytes": 3766,
+      "sha256": "e8197819958f4e43697ce75e1cfc59b729f4879b31add086cf22c0e5bda9f7ae"
+    },
+    {
+      "path": "mage-visit-runtime.js",
+      "bytes": 11468,
+      "sha256": "8a0fd61172a5c3ca5dc1c14813178a44ad9a352828301333672711c2c0f1cab4"
+    },
+    {
+      "path": "marine-routes.json",
+      "bytes": 70420,
+      "sha256": "1f46d7c11996a8968c02df7b29cdcbede69613b099cc9592f5900dd0ff3446a6"
+    },
+    {
+      "path": "marine-runtime.js",
+      "bytes": 23145,
+      "sha256": "b6908bd2de8a24798aa895cd7d850fc61f5ce1d4d59f7742144cdefa0fe525e4"
+    },
+    {
+      "path": "marine-safety.js",
+      "bytes": 3009,
+      "sha256": "31b82820000142f5d2e517f7443e3169d53c8099c2b4e2ad649052dde89a88f3"
+    },
+    {
+      "path": "marine.mjs",
+      "bytes": 8110,
+      "sha256": "b38dab153e8f6efbd76aa403d1d6c0b89412ceb707fa14363ce430ccb6f4ff56"
+    },
+    {
+      "path": "model-cache.mjs",
+      "bytes": 3904,
+      "sha256": "4b9144b905211e951da47e1cd46aea73f54f1870632821796fc5c748920de9ee"
+    },
+    {
+      "path": "models/014fa253-ec46-564b-953a-d493a810e053/model.glb",
+      "bytes": 207868,
+      "sha256": "1ba031c3c7562833096c23ae8fb44ea0b853a33095662ef339516316b9af5527"
+    },
+    {
+      "path": "models/0699c81b-9215-5682-86bc-e336ed18d912/model.glb",
+      "bytes": 8256,
+      "sha256": "f4ca20ade7a7be3475ccf0b5c0c4287aac2e73c9abba6225db0d27695c573adc"
+    },
+    {
+      "path": "models/06ecf7de-2277-593a-b6f6-951919346c77/model.glb",
+      "bytes": 27848,
+      "sha256": "73e76204166092afacad5edaa6748626ef04e20a9070e78666da92f4221684eb"
+    },
+    {
+      "path": "models/09ddba11-c240-5942-b775-74bd16945dc1/model.glb",
+      "bytes": 14128,
+      "sha256": "5125c22f6d3a3690dd92720f4460f96aafd998a43f1d3032e78220869f2a64fa"
+    },
+    {
+      "path": "models/0a4f3412-8b9f-555b-8cde-da3616cf70af/model.glb",
+      "bytes": 8260,
+      "sha256": "9ec0d769c286026b6505931693b8f7e329a72a4afc35e026dff887881d5d2afe"
+    },
+    {
+      "path": "models/0ef70902-518e-59c4-8ebf-b2809865ba0e/model.glb",
+      "bytes": 13564,
+      "sha256": "aa16314758204d5299be19e0be0478f327a0d5c812ab38d809b7b92340474904"
+    },
+    {
+      "path": "models/11c2ad87-53af-53ed-b61c-f11b40b4da3b/model.glb",
+      "bytes": 21596,
+      "sha256": "545e573ecb14eb1aaef3d5eb7c183e8495132e56263f6213de5ddfc9e3106a0a"
+    },
+    {
+      "path": "models/12057eab-c46c-5a6e-b806-8bddc250605a/model.glb",
+      "bytes": 31724,
+      "sha256": "c5628e6ee0666da68e98dd3feaca0e14b348799fd705e7d37170df15b3bbec0f"
+    },
+    {
+      "path": "models/128ed745-7fe1-57a3-9c69-2496471349c2/model.glb",
+      "bytes": 846200,
+      "sha256": "e2a47596a328b6a952a3f103f6f82fb24151e44f68c770fda28f2a002977e016"
+    },
+    {
+      "path": "models/26fbdfcb-f311-5f7c-b8bd-4c966702fd3c/model.glb",
+      "bytes": 380128,
+      "sha256": "4d6ce3667df0641ea07e665ff8eb9bd0deb6d3bf6a77e0f24b95ee53b7d8b60f"
+    },
+    {
+      "path": "models/293503d7-fbe5-51cb-ad7e-dc15671a85a4/model.glb",
+      "bytes": 1571172,
+      "sha256": "6956b48416d66c552453189ff9dbd2a76105279d51452891d28d267ea95adcd2"
+    },
+    {
+      "path": "models/298461a2-1aa2-5892-ac8f-b54d681124fa/model.glb",
+      "bytes": 50000,
+      "sha256": "a8137c0491fd628a246a3c6df01b8dfae77292b44960842387ee31cd8c72fe99"
+    },
+    {
+      "path": "models/2b614d3d-5077-5d3a-b275-abefdf0474a7/model.glb",
+      "bytes": 28984,
+      "sha256": "47c593d0886ca4461b0fdf4f680f0cdcaf7a5089a03a528d09c24947a6d4ed04"
+    },
+    {
+      "path": "models/322b0d1a-a2ff-54c0-8bfc-c145f99a78bd/model.glb",
+      "bytes": 1095896,
+      "sha256": "19ac072dbc0051f8a9a1d6dcb3114b97f0b22988fb41e69758336d488138cd33"
+    },
+    {
+      "path": "models/3808add9-4323-597b-b28a-36418bb07cee/model.glb",
+      "bytes": 14532,
+      "sha256": "337af12ef1b65bb6de96a0f4c23593c74b77f640fa9833d7cd52d8f3c6e7da92"
+    },
+    {
+      "path": "models/381b6ac5-c4f9-5fbf-adeb-65bbe33cf8bf/model.glb",
+      "bytes": 24176,
+      "sha256": "db5f8ddf8f292d590e1feee972289a9f7564f69c2a2727e9bfef0ffe4035140d"
+    },
+    {
+      "path": "models/386fcc0b-840a-55d7-b9fe-127ba5e8c9d1/model.glb",
+      "bytes": 19208,
+      "sha256": "1227afa6800191016bab0cdac7684a611c097a40d80bdfe4bd72e0c0e486731f"
+    },
+    {
+      "path": "models/38df7e73-0db3-5d68-9bb0-907972425882/model.glb",
+      "bytes": 8696,
+      "sha256": "030deac4663a969ab4c96399c3ca287b83ff78a45ef28b59cc70d8ef7aab940b"
+    },
+    {
+      "path": "models/43e719d2-3aec-54c6-8789-e009b7b13ffc/model.glb",
+      "bytes": 67144,
+      "sha256": "b8e9749126dadcf5524a41d307e9c5360895271a92177d79fc8f8be6d81ac721"
+    },
+    {
+      "path": "models/49b1c04f-1dab-5ae8-800b-b218654aa5ff/model.glb",
+      "bytes": 754060,
+      "sha256": "7868c660ed20bdd105ffb0f1ae62613aa062981ff44aa30487c3c5053354bc9c"
+    },
+    {
+      "path": "models/4f0ab911-503c-5554-9ba8-85d8288064ff/model.glb",
+      "bytes": 72320,
+      "sha256": "652c6024c3ec785e731800ca8ff382e27d6332bbfb295262f653a1b60d350400"
+    },
+    {
+      "path": "models/54558147-eae8-5958-8c04-64c6d17fa02e/model.glb",
+      "bytes": 1270280,
+      "sha256": "27b2f784437fd4ea17c0c58972d86ded74140c340d245473a6deb0e361bb2bf8"
+    },
+    {
+      "path": "models/546d9f77-5977-5d80-aa62-e3a3ab13d6e6/model.glb",
+      "bytes": 8180,
+      "sha256": "f10b98e221c83627d73d90a3d4fc19c7363b22f05fa4bf2ed00c7211365f6155"
+    },
+    {
+      "path": "models/5fbf4160-f6b8-5960-8452-8f494c57b44f/model.glb",
+      "bytes": 12016,
+      "sha256": "d4cca02843afa6714aee3a69000d0256321effd410ae01eb1efe16738c3dce48"
+    },
+    {
+      "path": "models/610dcc1b-fb9e-536f-8c49-82169ed0ab6a/model.glb",
+      "bytes": 15596,
+      "sha256": "721fdf7fc6e6cf3132fdfac0b557e74438a4120303ffabf8fa40007cce18571b"
+    },
+    {
+      "path": "models/641b4fb5-0d84-5de5-9762-00c62a908f89/model.glb",
+      "bytes": 19312,
+      "sha256": "a37f1f8dad79e65a6ffecdafdaade13b9fdeae0b156c683c89eacaeb83bae967"
+    },
+    {
+      "path": "models/67c0d37e-0e13-5ed8-b844-8aac3a815dae/model.glb",
+      "bytes": 11788,
+      "sha256": "f0b90fa470ac21aa371393b152d1ede7b4c7ec9df29a2b6eff62c182a54b9d6d"
+    },
+    {
+      "path": "models/6adeeb4f-73f5-52aa-9bb0-2b53d476a5bd/model.glb",
+      "bytes": 10600,
+      "sha256": "eb7972cc4fc30b1a44861e3c2c270295c85a4cd28a16bd8fdfcc6555ffa3c546"
+    },
+    {
+      "path": "models/7321a1d3-325f-5b81-8fd2-e04befc6a2b1/model.glb",
+      "bytes": 865272,
+      "sha256": "c2c23f0f4289440961a07035ea8bb77f4cc9e7bef548d08a2382e7c81b0bdca0"
+    },
+    {
+      "path": "models/7424503b-6880-5ec5-a98c-b91ecffd41a3/model.glb",
+      "bytes": 4547568,
+      "sha256": "8c2981dc0be546c7e9e9a8a4273d2e0949a76fc295a6ff06b9be723da525e3ad"
+    },
+    {
+      "path": "models/805c10dd-bc08-5c5f-8e18-2ce20a76cdf2/model.glb",
+      "bytes": 39412,
+      "sha256": "96e55b1788f59588ec37ab8317fe78537cd8a3697f8a00a3f498ce9cdf9750e6"
+    },
+    {
+      "path": "models/83a0f1c7-9ea1-5356-8972-7e0b0f9814c7/model.glb",
+      "bytes": 28956,
+      "sha256": "c9b48cfdd3e265ad6f073c5b58bcb2e66f4ebab122aa14c63d89665ad5825f7d"
+    },
+    {
+      "path": "models/84c4de20-1d70-5b73-bfda-718476f4a8ee/model.glb",
+      "bytes": 15404,
+      "sha256": "44c4877fe4d4c8f3e4a37888dfdd3b0d50e8acaedcc8d122b1ea681be81f6ec5"
+    },
+    {
+      "path": "models/84d0f9b6-fcd7-5e73-a520-77abecb232ab/model.glb",
+      "bytes": 8448,
+      "sha256": "576033920473108fb66569fe9c3f76a21f8262f6da111ae835b883ecf4510a87"
+    },
+    {
+      "path": "models/86601376-3515-5571-9ede-08c564d9fea5/model.glb",
+      "bytes": 50512,
+      "sha256": "70178e5856027e9d7630de26d5e0d79c0c3b95b3744d63e93423dfc47721e69f"
+    },
+    {
+      "path": "models/873312c0-5801-5457-a095-cdd818c4a702/model.glb",
+      "bytes": 63508,
+      "sha256": "54ffeb6772fffa09abe2753891ce640514dd33891f0f616fa0a1b2da40d54b57"
+    },
+    {
+      "path": "models/88f15031-ca9c-5f45-80fb-5e96e3127381/model.glb",
+      "bytes": 4408,
+      "sha256": "6384082eabdf1c0a1d4239a2f1cf9bfb81dc1327be4a81fb2841975db7cc3878"
+    },
+    {
+      "path": "models/8ded4a0b-19c0-5fc1-8274-00c2e22cea4f/model.glb",
+      "bytes": 1056840,
+      "sha256": "b04026f73d127033c08f9d42d91a9718b27c6eed0de38b3b48bbf9174292a694"
+    },
+    {
+      "path": "models/901711ca-ab72-5386-9190-25f2a2984dbb/model.glb",
+      "bytes": 179388,
+      "sha256": "412eda1088d0e1f4374d6a581957aff9cf65e0de3397442462a0d07f7bea6f2f"
+    },
+    {
+      "path": "models/95fb258c-d2c6-523c-8ce3-bfe0622eaab7/model.glb",
+      "bytes": 19012,
+      "sha256": "2a9dd153e80f1508ed5734b2174496936d29a152af0656a9e61e7c01081bf068"
+    },
+    {
+      "path": "models/98b27eba-954b-5eb9-83b6-4f2aadc09dbd/model.glb",
+      "bytes": 5516,
+      "sha256": "38dc0c21affa4e584b90c8afbd3878e986532a330ee735ea1bd1618e24fdfa9d"
+    },
+    {
+      "path": "models/991c7291-77ab-580d-b771-2b824ed09aa7/model.glb",
+      "bytes": 14716,
+      "sha256": "9598c8a28e4fd397455ebb2e8f5712e603dff34858c44626aa445f0b29b58b3e"
+    },
+    {
+      "path": "models/9c94f7f2-5e38-53ee-927d-2647b8a17b61/model.glb",
+      "bytes": 541524,
+      "sha256": "81da0648291227796c043e1402a1fba6a8c8ac46d8030b971a38b4bb427beb5c"
+    },
+    {
+      "path": "models/9e8ecddd-26c0-5ca4-86f0-dbcacc7d877d/model.glb",
+      "bytes": 49152,
+      "sha256": "41c140cd8c16c1f14f0a414908df219e53dcf3030569c347c52c2b180eeac307"
+    },
+    {
+      "path": "models/a46b4e1b-adf6-52cc-83d7-bc1679f2fbec/model.glb",
+      "bytes": 1056840,
+      "sha256": "6b6ae3384734316ae8aa1a691c8e995d43415ac907534bb85a1a1b841595fe5e"
+    },
+    {
+      "path": "models/a53a2a78-1a01-5df8-826a-2f2a2f349c5c/model.glb",
+      "bytes": 1363848,
+      "sha256": "c3751cf7bc50b8cf858586f371279be5995a71f8bf73451c33d137cecfabc124"
+    },
+    {
+      "path": "models/a71cae08-9cc2-5281-beef-075dc2c801bc/model.glb",
+      "bytes": 173472,
+      "sha256": "fc3a6a2db969239e80d099e5df3773bef55690d9329af380d3be189300cad221"
+    },
+    {
+      "path": "models/a8787865-18f1-5c4f-8a78-1357cefbb91d/model.glb",
+      "bytes": 3512764,
+      "sha256": "ee87519fba1e0c609fb5f22ba26b2d990ffed4987ba6aec1f2131a271b064eec"
+    },
+    {
+      "path": "models/aa9e3f70-d308-570e-a7a4-9881e7fca08e/model.glb",
+      "bytes": 16088,
+      "sha256": "8e23ac09497c490d4245d72b69a5a6b5dfecf5d1327b1613f9d253306ff19a18"
+    },
+    {
+      "path": "models/b121aaa9-83c2-59f0-a8fb-d844263a46ee/model.glb",
+      "bytes": 754228,
+      "sha256": "a2c3058c39a924cc3903d5d2179dd3f4624caca072a3dfac9a5707ae42dd9a47"
+    },
+    {
+      "path": "models/b2963e8b-3215-5994-8e83-1b92433ab378/model.glb",
+      "bytes": 2131460,
+      "sha256": "82628856a6a8af40d3de056742e970bfa6726ba8ea6b1c9fe09e0e1fd9bdb8fe"
+    },
+    {
+      "path": "models/b804f585-e789-5631-949a-276c67877228/model.glb",
+      "bytes": 7320,
+      "sha256": "1829f9e82eb456d52c556633bce14c01e8aff771d66b31de289a3487a876465a"
+    },
+    {
+      "path": "models/b9ab35c8-f617-5da8-9399-4182dbbe14f6/model.glb",
+      "bytes": 36100,
+      "sha256": "53e1940059c7c1aba5339ed1b0b3bafcc9331dbb32875e3955c26a14375f31a3"
+    },
+    {
+      "path": "models/baa03760-c4b0-57e8-ba10-ba96a9fd2420/model.glb",
+      "bytes": 27672,
+      "sha256": "c7f1521885d7a4a54092349de394770af77d1bfeba7456de23dcf4126091eafd"
+    },
+    {
+      "path": "models/bb072569-5e26-511b-a2cc-62dd73039bb5/model.glb",
+      "bytes": 1194340,
+      "sha256": "3476c1daf0a9823c0b966e476e90537d83ebae5c3b38122c815dcc4a075b40c3"
+    },
+    {
+      "path": "models/c6019d6d-291e-5c63-812f-33d48f0ba513/model.glb",
+      "bytes": 9400,
+      "sha256": "4426ab91c7833cb075cd1df78cac807c40f0139c5bdf9652cff579bcf823568f"
+    },
+    {
+      "path": "models/c6822cee-2d97-52e1-834d-7f54c2494b94/model.glb",
+      "bytes": 29992,
+      "sha256": "43881e879c7a5935626e9c1dcec6e5d4f52b0761b901c3530684416f8ef46694"
+    },
+    {
+      "path": "models/c7611b32-5165-53f3-b3b7-cefcdac564e8/model.glb",
+      "bytes": 67452,
+      "sha256": "6200a9aa544ece12972f36db0945c44301b3b1b35ecf450362de5e49afab8f09"
+    },
+    {
+      "path": "models/c8225563-ea6d-5ab5-9c71-47247284e447/model.glb",
+      "bytes": 16024,
+      "sha256": "04ee878a493cab2955528a94390eb80ee2295a668e254618d6eacc8b5d05ff0a"
+    },
+    {
+      "path": "models/ca46702c-1491-5b2b-83d4-f7eb64ff76b3/model.glb",
+      "bytes": 62112,
+      "sha256": "87408b65d825a31fd1ae72fc6cd8f63379d2d62068f8a235f43620373f87800d"
+    },
+    {
+      "path": "models/cbb02be2-880b-59f2-8cef-e1e16d7e7985/model.glb",
+      "bytes": 56720,
+      "sha256": "5fb7664bfeee4f29c8c21ba0f6f8d907cd511b7872e709738a01f896c64e8210"
+    },
+    {
+      "path": "models/cc492342-c7f7-550a-ba8e-1a2b21041fd0/model.glb",
+      "bytes": 16248,
+      "sha256": "5039644d68c065ff52b39ff9e70a1f2b70e5378b436b7e9f5899e90506b5e871"
+    },
+    {
+      "path": "models/d07cf700-0ad5-5076-a137-86cd06e9baa0/model.glb",
+      "bytes": 1144848,
+      "sha256": "93427063e4df43423e6a474255e52d2aaa688b0c8a09e4247d2cd7d71de386ff"
+    },
+    {
+      "path": "models/d753279b-bd22-5c14-8680-c0d66f5e0887/model.glb",
+      "bytes": 36116,
+      "sha256": "691ae4172a5d629df7434a89039a75ada3f412317941d52b25847698d21c4d9b"
+    },
+    {
+      "path": "models/df2ec34d-7eba-5e21-aec0-a698209db22f/model.glb",
+      "bytes": 7880,
+      "sha256": "6000e6d8a9a782351ec39c0d7b8236eb8da5a78fe91497f37f7a5aa2d11fa430"
+    },
+    {
+      "path": "models/e03256bb-c91b-5cc4-9faa-4b47b733c1ee/model.glb",
+      "bytes": 806244,
+      "sha256": "5ac7cf3d7b7a850d6520e51f704c5e15045e1ffd2432f3b484b76b8a74987d80"
+    },
+    {
+      "path": "models/e116a4d1-f093-56da-8ec8-56a7f166c2c8/model.glb",
+      "bytes": 6232,
+      "sha256": "0136924eed8f9939e9541adb8555c4a17a950815f60575fc9b38cfdbdf7ff46e"
+    },
+    {
+      "path": "models/e383a37c-1dca-5509-abe8-22ad7c1e15f8/model.glb",
+      "bytes": 16564,
+      "sha256": "fcc9f8c6bcff92188d410d863d2a81f5b9b5b740b04e4e86b0ccbf3eca875db1"
+    },
+    {
+      "path": "models/e413d6ff-6eef-59c8-9751-15eb675cc276/model.glb",
+      "bytes": 20960,
+      "sha256": "5dc94d4d1c366085c06898d3d256e2cc81f5288a511a4c036e1160a153f98540"
+    },
+    {
+      "path": "models/e5e7ddfb-8d6e-5809-9573-2becd8ae4cf3/model.glb",
+      "bytes": 1329800,
+      "sha256": "c2935b5dfcffd33c766aff4ef09e5c53fd91e55db2a0851c05655e07ce41c8bf"
+    },
+    {
+      "path": "models/f998828b-bad3-55b0-b079-7b32d2b1b6ef/model.glb",
+      "bytes": 27860,
+      "sha256": "fb9874858362f580ec5330be39b82401b50b7d5392c0dacd6eedd1b14581aaf0"
+    },
+    {
+      "path": "models/fbe91f9a-7fe0-5e48-b2eb-dd78f5831ec1/model.glb",
+      "bytes": 6328,
+      "sha256": "744b982c32de683926e2ada56be19081431b2dad818995ebb9b521f0d4507945"
+    },
+    {
+      "path": "models/ff7a8021-6a99-54cc-bcd5-2b588e7fbbd8/model.glb",
+      "bytes": 6000,
+      "sha256": "73690750895019b17980bf1ec7bc6062fb8677c635ab22cd69504e69dcf0b8a4"
+    },
+    {
+      "path": "mountain-weather-runtime.js",
+      "bytes": 5491,
+      "sha256": "4c82adcdc3d9cbd197951d0a653d6d835a36f252c56e1ca59db73d53a3b2951d"
+    },
+    {
+      "path": "mountain-weather.mjs",
+      "bytes": 692,
+      "sha256": "351e016c821c0d2eae8cc2c1fbc507d47b132c4e743d69870c61d8c2edf7a728"
+    },
+    {
+      "path": "ocean-current.mjs",
+      "bytes": 4440,
+      "sha256": "6e265139894238475d5d7a726d7ab0649dfd56a426e20453d3dece9b4a9729b0"
+    },
+    {
+      "path": "ocean-flow.json",
+      "bytes": 200170,
+      "sha256": "28d7d738969cc925935ddb247e554a507861fea7fd7242aa68871a9f6f5bd87c"
+    },
+    {
+      "path": "performance-tracking.mjs",
+      "bytes": 2247,
+      "sha256": "9d7b14484646bcee5c9879d20df029d0e09fe9071544b589ca53826e694032c8"
+    },
+    {
+      "path": "photo-caption.mjs",
+      "bytes": 405,
+      "sha256": "9107b960476f877c3fa007f8f73cc2575031e0a0b76f96cbf5e9869233cb8c28"
+    },
+    {
+      "path": "photo-store.mjs",
+      "bytes": 916,
+      "sha256": "b46d5ef704dd820018c2b17538ce9a0b58ca4e0851eeca3d5c35a7deeffa47bc"
+    },
+    {
+      "path": "planet-layout.css",
+      "bytes": 8265,
+      "sha256": "f46e1060ae5331b8f233f25e35f98c412b3483889efcc29221d55f0adfd40a41"
+    },
+    {
+      "path": "planet-layout.json",
+      "bytes": 42950,
+      "sha256": "c8a03cb989a5db428f85b958bff0dce3a58756d081107be39f864c573ad1116c"
+    },
+    {
+      "path": "planet-readable.css",
+      "bytes": 13162,
+      "sha256": "48085b1332cab7b6bfabaa30b5eb98fc03a2a90cf90ca1fc041191eba4cb7deb"
+    },
+    {
+      "path": "planet.css",
+      "bytes": 11912,
+      "sha256": "a3dbc6faf307381059c87dff97442df234adaed5b873a5d40136a023279c5f27"
+    },
+    {
+      "path": "planet.html",
+      "bytes": 51204,
+      "sha256": "9cb1b16729747b52605b52c8a9014da5e5f947dc73eb2fe00af8170f20b1421f"
+    },
+    {
+      "path": "planet.js",
+      "bytes": 70419,
+      "sha256": "721b24632ae3b0158e62421d72a7686010ede8db35cf6af48dbb8ee826eff94e"
+    },
+    {
+      "path": "portal-mage.js",
+      "bytes": 8246,
+      "sha256": "aba074a6a1a08aece40727f661311b82331b6e3fdf251dfde37aa9b8fb24c15c"
+    },
+    {
+      "path": "portal-transit.mjs",
+      "bytes": 2470,
+      "sha256": "d15f26e00514a26de30027d39b00859ffc673783441c1b396d6376a1c13fd7ac"
+    },
+    {
+      "path": "ray-caption-layout.mjs",
+      "bytes": 2622,
+      "sha256": "2239a6295581ec396eead3d1301cf92f019ac641fde071f3a12a632fc919edbf"
+    },
+    {
+      "path": "relativity.mjs",
+      "bytes": 1403,
+      "sha256": "39ddbefd7e9bdcbf88a30dc9286b0d2c399955c9f9a4c2ae8ce94db2753b4eb8"
+    },
+    {
+      "path": "render-performance.mjs",
+      "bytes": 5578,
+      "sha256": "952f3bdae8abd29102e6b3b41baa9a954095f94efbb3ca10be35d0052814f3da"
+    },
+    {
+      "path": "rescue-memory.css",
+      "bytes": 1527,
+      "sha256": "4537c4e3658db1882a3433da47acb24b0e13c3e2476103df128e5d97e7bc00cf"
+    },
+    {
+      "path": "rescue-memory.js",
+      "bytes": 5271,
+      "sha256": "c62e826c6a263e41bb92086c517dc9ea09afc926193595740a7ca42ba1e68704"
+    },
+    {
+      "path": "rescue-memory.mjs",
+      "bytes": 827,
+      "sha256": "b9497124914695542b1f583b59c0796b8558d957e55e42dc143a9824b0593db0"
+    },
+    {
+      "path": "runner-afterimages.js",
+      "bytes": 2089,
+      "sha256": "34898c97e857c6b8091e165c9a01f519ed31405da40ec7695b85d7e5fbc08ef6"
+    },
+    {
+      "path": "runner-reunion-story.mjs",
+      "bytes": 1565,
+      "sha256": "860030d70f80d0956e98337b1885a0b0fdf0009b9254556397d2f0fee7be1918"
+    },
+    {
+      "path": "runner-reunion.js",
+      "bytes": 13027,
+      "sha256": "88ccba2fd8007998d752b55ef65c15a16d0d407b59f4dc616bde6604ce9879cd"
+    },
+    {
+      "path": "satellite-hero-rescue.js",
+      "bytes": 4553,
+      "sha256": "8ca4bcf34afb1cd8980218a5f710ba7fda4430458e57dffbca3ce59673fedbf7"
+    },
+    {
+      "path": "satellite-ops-runtime.js",
+      "bytes": 15257,
+      "sha256": "891a052c78613a8ce02e3ad7c22521f270f4e2b369923614b08ce15b071a0492"
+    },
+    {
+      "path": "satellite-ops.mjs",
+      "bytes": 7955,
+      "sha256": "be98f1f3eb80524f1d803af5441e62c7dccc9897e602f5a4ec38d5326149a5ee"
+    },
+    {
+      "path": "satellite-orbit-story.mjs",
+      "bytes": 1843,
+      "sha256": "af66232a0c181ad80179682ba9dc6b2194dcdfafbb578ccd993f76c2c3fa39ba"
+    },
+    {
+      "path": "satellite-propulsion.js",
+      "bytes": 2595,
+      "sha256": "d356a98f62ef286094549a51f81200be47aa3bcfc984ee4a4538d2757d92bbf3"
+    },
+    {
+      "path": "satellite-weather-runtime.js",
+      "bytes": 5050,
+      "sha256": "fb94e243287d1f5914fcfc797fa59bc3cb4321873379bb753d9880d2a7a3a493"
+    },
+    {
+      "path": "satellite-weather.mjs",
+      "bytes": 478,
+      "sha256": "6826ede8a5f25cb5a53a2f67eecaddf5e61873e313b70deb76a9d396a8aef41e"
+    },
+    {
+      "path": "scene-interface.js",
+      "bytes": 3449,
+      "sha256": "acf54a144473c2b720c015522fb818907c31859c428d1c193fc21e92838b9fde"
+    },
+    {
+      "path": "scene-loading.css",
+      "bytes": 3395,
+      "sha256": "42914717c57b13eb464a73c7af8d0759232a433436326518c0753b8d032ccb8b"
+    },
+    {
+      "path": "scene-loading.js",
+      "bytes": 2887,
+      "sha256": "b84069a754be6d0ba8389e27ea6af275ef13735f61d49bc5a9132f0eeff1cdfc"
+    },
+    {
+      "path": "scene-navigation.css",
+      "bytes": 3799,
+      "sha256": "b6b8c0594b8a4af03c7d7a0cc572577a162b747fcf55638262e1b2cf834b1667"
+    },
+    {
+      "path": "scene-panels.css",
+      "bytes": 7046,
+      "sha256": "8a16a0eee88f86d1784180ca499728b7fd905160a9c0389dd633d20745378596"
+    },
+    {
+      "path": "scene-panels.js",
+      "bytes": 6546,
+      "sha256": "b8b24705f604bc3e927f5e22322fcaf12c98124665cdb30026f2a4e0707390c0"
+    },
+    {
+      "path": "scene-viewport.js",
+      "bytes": 3270,
+      "sha256": "e3c6aa97d971459087374c25162d7c447ad89479e00c37d51e63f7dc81e05a64"
+    },
+    {
+      "path": "scenic-camera.mjs",
+      "bytes": 1807,
+      "sha256": "c8b60d171698c1286c57c1afbc8e652c30c8dba76fae5db54bec10033928c0d9"
+    },
+    {
+      "path": "science-guides.js",
+      "bytes": 12241,
+      "sha256": "154e70041e4dae71ce3c51853cd406832aa1b3e0ebea98b2c4d359794c2b791a"
+    },
+    {
+      "path": "sensor-visibility.mjs",
+      "bytes": 524,
+      "sha256": "d7ed6aafd6b8a90f0f06b1ed22131119a2d72271267bb4d34d1e44c92d43606e"
+    },
+    {
+      "path": "settings-reset.mjs",
+      "bytes": 399,
+      "sha256": "ca83afff0649d47657e3699e4852bc6677b682fa3681ecbc88c0e37696e489cb"
+    },
+    {
+      "path": "shadow-pass.mjs",
+      "bytes": 470,
+      "sha256": "98893b757fd4fcf95aa7d411a9656a43578853d46f19138ae4e97650322f6035"
+    },
+    {
+      "path": "spacewalk-runtime.js",
+      "bytes": 4125,
+      "sha256": "aef2009f9a5f33f1285f24cc31f1057b33e5aaa70c5c1a5e18bf51e95206b660"
+    },
+    {
+      "path": "spacewalk.mjs",
+      "bytes": 2319,
+      "sha256": "15eb76d637eee2dcf15605dd503578ca91fee1af518824e0bdd3287a539e2d96"
+    },
+    {
+      "path": "spatial-slice-frame.js",
+      "bytes": 901,
+      "sha256": "8f7af2eb39b5353656b62a708fa3081ac6494a227498a09fa296453845b41fa7"
+    },
+    {
+      "path": "spider-city-leap.js",
+      "bytes": 12367,
+      "sha256": "c914a311b3b5d4f179cb8414dc7223d78e8716e808e5ef66cd4964799aaa6e4b"
+    },
+    {
+      "path": "spider-ground.js",
+      "bytes": 3172,
+      "sha256": "09ebb24b7e8a4669c8e40823655c531ac08006ee5f0e16826513a6c10600950c"
+    },
+    {
+      "path": "spider-repair.js",
+      "bytes": 11735,
+      "sha256": "826cf21b9210a4e1c88d605ed2959935ff8558894db692f91b9bddabc0c0e24b"
+    },
+    {
+      "path": "spider-rescue.css",
+      "bytes": 664,
+      "sha256": "a304e452711441cf89cc30cee86bd00779072c17eda0747fd75e6ca3e73bf71d"
+    },
+    {
+      "path": "spider-rescue.js",
+      "bytes": 16256,
+      "sha256": "5404110be5e7e5aadd831eacde249d3fe853505a76c33900a8c4d58c6b9523e6"
+    },
+    {
+      "path": "spider-rescue.mjs",
+      "bytes": 2734,
+      "sha256": "a9c07ee9b97ef9e1fc441283b577f6bb710cf7332a23752f78e7c9228cec60a0"
+    },
+    {
+      "path": "spider-rig.js",
+      "bytes": 5140,
+      "sha256": "76b325fa0ea8ff9e507be8074b4122cf1780e98f5671302bfe931e63e7c72a67"
+    },
+    {
+      "path": "spider-standby.js",
+      "bytes": 7977,
+      "sha256": "b6ff2280bacd65162ba76353257fa31f9e7c42bc6cc3fca3ff7c9d6551766444"
+    },
+    {
+      "path": "starter-signal.js",
+      "bytes": 1386,
+      "sha256": "21ac5fa9b5106e320960def1da02397a1e3cfbd057b0b5b3542bddd0cc1f84e9"
+    },
+    {
+      "path": "surface-observer-runtime.js",
+      "bytes": 11693,
+      "sha256": "9849536028b925aaf0141c2649a2764d5d304f6c92cd82c0b79df1be1d5d6a59"
+    },
+    {
+      "path": "surface-observer.mjs",
+      "bytes": 2508,
+      "sha256": "256be9fa1cfdd212ddb5fc7347e8f071288a62b3e87c136b9cfcc69cc2c2a916"
+    },
+    {
+      "path": "tidal-light.mjs",
+      "bytes": 1279,
+      "sha256": "00768501e9abb5d13aeb66c439400771917b4de69b6b43828d9c62a5f358f950"
+    },
+    {
+      "path": "tidal-phase-controls.js",
+      "bytes": 3038,
+      "sha256": "bc1519813103f23418756f0107451e7f21a27fc5b3e3995d68d49a6c2d7cbf40"
+    },
+    {
+      "path": "twin-runtime.js",
+      "bytes": 13426,
+      "sha256": "f93f53fcbcfd4a7495aeb0bbf8d9aa5728aed926621317f4777363c3d2e86a06"
+    },
+    {
+      "path": "twin-story.mjs",
+      "bytes": 1551,
+      "sha256": "07a9c29c270f7439e0e1a8151e7e4125ba706f8cb56464f945116ea74017e34e"
+    },
+    {
+      "path": "universe-assets.js",
+      "bytes": 4731,
+      "sha256": "10f4a7cffadff284ed0f56a87698de2dcca8e8fe10102cedd8e79c23f9221eb8"
+    },
+    {
+      "path": "universe-assets.json",
+      "bytes": 979,
+      "sha256": "2e3f31e6fec9a4f47f4c27201a171333d7c5d2a48bbbfeeac0ab07af495a5b4c"
+    },
+    {
+      "path": "universe.css",
+      "bytes": 8431,
+      "sha256": "0eac27e9009f1968e058e1b6e8d7fb6b85cccb93079dece42f938e9f729502c9"
+    },
+    {
+      "path": "universe.html",
+      "bytes": 8519,
+      "sha256": "62b50002eac4a57414d8b90d6f08d2ab241dc7bac4147cfe573600ede753a3ca"
+    },
+    {
+      "path": "universe.js",
+      "bytes": 31667,
+      "sha256": "c2834dc517eea13aaecf038a20e07cbacd32d5fa548b00eae396ecdf312b6603"
+    },
+    {
+      "path": "vendor/LICENSE-three.txt",
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "path": "vendor/addons/controls/OrbitControls.js",
+      "bytes": 32134,
+      "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+    },
+    {
+      "path": "vendor/addons/loaders/GLTFLoader.js",
+      "bytes": 110273,
+      "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+    },
+    {
+      "path": "vendor/addons/utils/BufferGeometryUtils.js",
+      "bytes": 31768,
+      "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+    },
+    {
+      "path": "vendor/three.module.js",
+      "bytes": 1314681,
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    {
+      "path": "viewer.js",
+      "bytes": 3951,
+      "sha256": "70a017c9e597a42dc2005898159445826c41a5382bcff17dce3b84a7e943e9a9"
+    },
+    {
+      "path": "visitor-board.js",
+      "bytes": 2112,
+      "sha256": "8df4d6f4e2df2c8006904e9a2c3093daf1d7f467a0dbc6b02bb3941e1ccd1c68"
+    },
+    {
+      "path": "visitor-stats.mjs",
+      "bytes": 3401,
+      "sha256": "8117f0aacb69f943736a9c0c2265f97f219b7d9e377821b19afac4973ded5b18"
+    },
+    {
+      "path": "weaver-flight.js",
+      "bytes": 1067,
+      "sha256": "339f2d2f339d6347415788487e0cdf7c2efb2c17749a6f83c6caa5dee37d6711"
+    },
+    {
+      "path": "weaver-rig.js",
+      "bytes": 835,
+      "sha256": "1d20c0a2d75c95bf7280e52cb11597417f027841b42350b847b0d8c992c17c66"
+    },
+    {
+      "path": "whirlpool-runtime.js",
+      "bytes": 6854,
+      "sha256": "b852256e77d542dec0eaabc20df4779dec195d240d87cb176f0aea544311243f"
+    },
+    {
+      "path": "whirlpool.mjs",
+      "bytes": 3740,
+      "sha256": "8f5f5e6470f67dbf5a858ef629dd7ba1c31884c7e706d1c9e33724150602665f"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雙星遠航 · 奇異巴拉的時空之門</title><link rel="stylesheet" href="./universe.css?v=103cb6e96b50"><link rel="stylesheet" href="./scene-navigation.css?v=103cb6e96b50"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body data-build="103cb6e96b50">
+<main class="universe-layout">
+ <section class="stage-column" aria-label="雙星遠航場景">
+  <div class="title-row"><div><p class="eyebrow">卡皮超拉 × 奇異巴拉 · 靜態路徑比較</p><h1>近在眼前，遠在路上。</h1></div><div class="world-time"><small>兩端同步時間</small><strong id="coordinate-time">0.00 <em>年</em></strong></div></div>
+  <div id="universe" aria-label="可拖曳環繞的雙星球、正常航路與蟲洞"><div id="loading" role="status">正在載入兩個世界…</div></div>
+  <nav class="camera-nav" aria-label="雙星場景視角"><a class="camera-home" href="./planet.html">返回卡皮星</a><button data-camera="overview" class="active">雙星全景</button><button data-camera="home">卡皮星</button><button data-camera="aurora">曙光星</button><button data-camera="super">跟隨超拉</button><button data-camera="mage">跟隨奇異巴拉</button><details id="journey-highlights" class="highlights-menu"><summary aria-controls="highlight-actions">精彩回顧<span aria-hidden="true"> ▾</span></summary><div id="highlight-actions" class="highlight-actions"><button id="super-landing-preview" disabled>看超拉著陸</button><button id="portal-entry-preview">跨入慢動作</button><button id="portal-exit-preview">跨出慢動作</button><button id="carpet-story-preview">披風魔毯故事</button></div></details></nav>
+  <div class="playback"><button id="journey-play" class="primary" disabled>同時出發</button><button id="journey-reset" disabled>重新比較</button><label class="timeline-label">共同時間軸<input id="journey-seek" aria-label="共同時間軸" type="range" min="0" max="1" step=".001" value="0" disabled></label><select id="playback-rate" aria-label="展示播放倍率"><option value=".25">故事慢速 · 0.25 年／秒</option><option value=".5">慢速 · 0.5 年／秒</option><option value="2" selected>標準 · 2 年／秒</option><option value="5">快速 · 5 年／秒</option></select></div>
+  <p class="stage-note"><span class="legend blue"></span>正常空間航路 <span class="legend gold"></span>假想蟲洞捷徑 · 暫不計雙星引力 <span id="scene-status">拖曳環繞，滾輪縮放；說明與控制不遮住場景。</span></p>
+ </section>
+ <aside aria-label="遠航比較與設定">
+  <div class="aside-heading"><span>同時出發 · 相同局部速度</span><b id="gamma-label">γ 1.667</b></div>
+  <article class="route-card ordinary"><div class="route-heading"><h2>卡皮超拉</h2><span id="normal-status">待命</span></div><p>逐風裝 · 沿正常空間測地線前進</p><div class="arrival"><div><small>抵達時間</small><strong id="normal-arrival">50.00 <em>年</em></strong></div><div><small>旅程固有時間</small><strong id="normal-proper">30.00 <em>年</em></strong></div></div><progress id="normal-progress" max="1" value="0"></progress><div class="live-clock">目前身上時鐘 <b id="normal-clock">0.00 年</b></div></article>
+  <article class="route-card shortcut"><div class="route-heading"><h2>奇異巴拉</h2><span id="wormhole-status">待命</span></div><p>織界旅裝 · 接近入口 → 蟲洞 → 離開出口</p><div class="arrival"><div><small>抵達時間</small><strong id="wormhole-arrival">10.00 <em>年</em></strong></div><div><small>旅程固有時間</small><strong id="wormhole-proper">6.00 <em>年</em></strong></div></div><progress id="wormhole-progress" max="1" value="0"></progress><div class="live-clock">目前身上時鐘 <b id="wormhole-clock">0.00 年</b></div></article>
+  <p id="comparison-result" class="comparison-result">蟲洞路程較短，預計早 40.00 年抵達。</p>
+  <p class="note">「抵達時間」由兩端同步的靜止時鐘讀取；「旅程固有時間」只計在途。抵達後，身上時鐘會繼續走。</p>
+  <section class="controls-section"><h2>一起改變條件</h2>
+   <label>兩位旅者的局部速度 <output id="beta-label">0.800 c</output><input id="journey-beta" aria-label="兩位旅者局部速度" type="range" min="0" max=".999" step=".001" value=".8"></label>
+   <label>正常航路長度 <output id="distance-label">40 光年</output><input id="journey-distance" aria-label="正常航路長度" type="range" min="20" max="80" step="5" value="40"></label>
+   <label>蟲洞內部長度 <output id="throat-label">4 光年</output><input id="journey-throat" aria-label="蟲洞內部長度" type="range" min="1" max="12" step=".5" value="4"></label>
+   <p class="note">蟲洞路線另外包含入口與出口各 2 光年，共 <b id="wormhole-length">8</b> 光年。改速度、長度或開關門會重新計時。</p>
+   <button id="gate-toggle" class="gold-button" aria-pressed="true">奇異巴拉收起雙門</button>
+  </section>
+  <section class="controls-section"><h2>空間折疊示意</h2><label>把兩端折向彼此 <output id="fold-label">210°</output><input id="space-fold" aria-label="空間折疊示意角度" type="range" min="0" max="300" step="1" value="210"></label><label class="check"><input id="space-grid" type="checkbox" checked>顯示空間示意網格</label><p class="note">折疊只改示意圖，正常航路仍是 <b id="intrinsic-distance">40</b> 光年；旅者無法跳過圖中兩層間的空隙。調整折疊不會重設時間。出發朝向曙光星，出口設在抵達點前方；兩座星門保持直立相對。接駁各 2 光年；極端折疊時只縮短航段的繪圖比例，路程與時計不變。</p></section>
+  <section class="throat-section"><div><h2>蟲洞中央通道</h2><span id="throat-status">等待進入</span></div><div id="throat-view" aria-label="有限長度蟲洞的中央行進通道"></div><p class="note">奇異巴拉進門後取下披風，展成起伏的魔毯巡航；取下與收回都從身側升降，最後繞到肩後披好。故事慢速讓巡航展示更久，實際速度與時計不變。四周網格是通道截面，中央光帶輔助定位。橫軸為徑向固有距離 ℓ，環半徑為 √(b² + ℓ²)，不是保長度的歐氏嵌入曲面。</p></section>
+  <details id="model-details"><summary>理論與計時方式</summary><p>第一版採靜態、兩門同步、無重力鐘差的路徑比較。兩顆星球是遠航站的視覺標記，未求解雙星引力，也未把卡皮星的 Schwarzschild 質量公式加到這裡。</p><p>正常路線採平直時空；滑行段為類時測地線，折疊是保長度的嵌入示意。蟲洞內採超靜態球對稱模型：ds² = −c²dt² + dℓ² + (b² + ℓ²)dΩ²。徑向滑行以相同局部速度前進；兩門時間無偏移。這裡只取有限通道區段，與正常航路作理想接駁，未建構完整的全域時空接合解。</p><p>t = L / v；τ = t√(1 − v²/c²)。長度以光年、時間以年計，c = 1 光年／年。起步、接駁及抵達的加減速簡化為理想極限；在節點轉向時不宣稱整段世界線是測地線。開門特效及展示播放倍率不增加或省略旅程時間。</p><p>可穿越蟲洞屬未證實的假想幾何；此處假設通道已存在，未模擬製造與維持所需的物質。本模型無時間倒流，旅行者局部速度始終小於 c。門內影像是場景預覽，未模擬光行時或透鏡。此處星環設定為科幻可承載環帶，角色直接站在環面；不代表真實土星粒子環可站立。星球自轉及魔毯姿勢只作展示，不改旅者的路程與時計。</p><p><a href="https://www.einstein-online.info/en/explandict/Wormhole/" target="_blank" rel="noreferrer">Einstein Online：蟲洞</a> · <a href="https://www.einstein-online.info/en/spotlight/geometry_force/" target="_blank" rel="noreferrer">自由落體與幾何</a></p></details>
+<p class="model-badge">理想化靜態比較 · 假想可穿越蟲洞<br>星球大小、分布與角色比例為展示尺度；兩位角色略作並排分離，以遠航站定義共同出發與抵達。</p>
+ </aside>
+</main><script type="module" src="./universe.js?v=103cb6e96b50"></script></body></html>
